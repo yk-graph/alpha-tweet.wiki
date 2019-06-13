@@ -10,3 +10,7 @@ p array
 # => [:Ruby, :Python, :PHP]
 ```
 
+### omniauth（Facebook）
+- Facebookのdeveloperページで callbackURL を登録する必要があり、そのURLが違うと認証できない
+- callback URLは `omniauth-facebook` を使用した時にデフォルトで付与されるURLを登録する必要がある
+```(例) https://<yourdomain>/users/auth/facebook/callback```
